@@ -1,0 +1,1 @@
+![Oganigwe](https://github.com/EDWINOKUMU/--1-12-1-11-php-declare-strict_types-1-namespace-PhpMyAdmin-Controllers-Server-use-PhpMy.git)Welcome to the --1-12-1-11-php-declare-strict_types-1-namespace-PhpMyAdmin-Controllers-Server-use-PhpMy wiki!**all things to be directed**
